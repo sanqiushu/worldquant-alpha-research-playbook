@@ -1,0 +1,4 @@
+interface:
+  display_name: "WorldQuant Alpha Research Playbook"
+  short_description: "用经济假设、停止规则和稳健性测试研究 Alpha"
+  default_prompt: "使用 $worldquant-alpha-research-playbook 以经济假设为单位研究 Alpha：先定义研究契约和最小基线，再执行单变量实验、停止规则、组合消融与稳健性复核。"

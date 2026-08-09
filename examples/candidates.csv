@@ -1,0 +1,5 @@
+id,sharpe,returns_pct,turnover_pct,drawdown_pct
+slow-fundamental,1.84,10.20,18.00,4.10
+fast-price-pressure,2.05,15.40,82.00,7.80
+unstable-high-return,1.10,18.50,35.00,16.20
+weak-baseline,0.35,2.10,12.00,9.40
